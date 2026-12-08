@@ -2,7 +2,7 @@
 A Python-based DNA Sequence Analyser that performs basic genomic sequence analysis using Biopython. Includes nucleotide composition, GC content, GC skew, reverse complement, transcription, codon frequency, and translation.
 
 
-## 🔬 Features
+## Features
 - FASTA sequence parsing
 - Nucleotide composition (A, T, G, C)
 - GC and AT content calculation
@@ -13,19 +13,19 @@ A Python-based DNA Sequence Analyser that performs basic genomic sequence analys
 - DNA translation into amino acids
 - Data visualisation
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - Biopython
 - Pandas
 - Matplotlib
 - Google Colab
 
-## 📂 Dataset
+## Dataset
 - **Organism:** *Salmonella enterica* serovar Typhimurium LT2
 - **Format:** FASTA (`.fna`)
 - Includes chromosome and plasmid sequences.
 
-## 🚀 How to Run
+## How to Run
 1. Open the notebook in Google Colab.
 2. Upload the FASTA dataset.
 3. Install the required libraries:
